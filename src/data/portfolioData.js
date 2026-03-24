@@ -16,7 +16,7 @@ export const personalInfo = {
   },
 };
 
-export const aboutText = `I'm a passionate Computer Science Engineering student with a deep interest in 
+export const aboutText = `I'm a dedicated Computer Science Engineering student with a deep interest in 
 building impactful software. I specialize in full-stack web development and love exploring 
 the intersection of AI and real-world applications. When I'm not coding, you'll find me 
 solving competitive programming problems or experimenting with new technologies. 
